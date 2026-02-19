@@ -28,6 +28,21 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <nav className="border-b border-[var(--card-border)] bg-[var(--card)]">
+          <div className="max-w-6xl mx-auto px-4 py-3 flex items-center gap-6">
+            <span className="text-sm font-bold">
+              <span className="text-[var(--accent-light)]">SENN</span> Scanner
+            </span>
+            <div className="flex gap-4 text-xs">
+              <a href="/" className="text-gray-400 hover:text-white transition-colors">
+                File Scanner
+              </a>
+              <a href="/youtube" className="text-gray-400 hover:text-white transition-colors">
+                YouTube Frames
+              </a>
+            </div>
+          </div>
+        </nav>
         {children}
       </body>
     </html>
